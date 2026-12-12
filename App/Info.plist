@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Piko</string>
+<key>CFBundleExecutable</key><string>Piko</string>
+<key>CFBundleIdentifier</key><string>io.github.james-826.Piko</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>Piko</string>
+<key>CFBundleShortVersionString</key><string>0.3.0</string>
+<key>CFBundleVersion</key><string>3</string>
+<key>CFBundleDevelopmentRegion</key><string>zh-Hans</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSDownloadsFolderUsageDescription</key><string>导入你选择的图片，或在你开启监听后收集新增图片。</string>
+<key>NSPasteboardUsageDescription</key><string>导入你粘贴的图片，或在手动开启收集后保存新复制的图片。</string>
+</dict></plist>
